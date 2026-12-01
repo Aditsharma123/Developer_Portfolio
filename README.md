@@ -18,9 +18,9 @@
 | :--- | :--- |
 | **Student Name** | **Adit Sharma** |
 | **Roll Number** | `2601630021` |
-| **Program & Batch** | B.Tech CSE (AI & ML) &bull; Batch 2026–2030 |
+| **Program & Batch** | B.Tech CSE (Robotics and AI) &bull; Batch 2026–2030 |
 | **Institution** | K.R. Mangalam University, Gurugram |
-| **Specialisation Track** | Artificial Intelligence & Machine Learning (`AI / ML`) |
+| **Specialisation Track** | Robitcs and Artificial Intelligence |
 | **Live Deployment** | [aditsharma123.github.io/DeveloperPortfolio](https://aditsharma123.github.io/DeveloperPortfolio/) |
 | **Source Repository** | [github.com/Aditsharma123/DeveloperPortfolio](https://github.com/Aditsharma123/DeveloperPortfolio) |
 
